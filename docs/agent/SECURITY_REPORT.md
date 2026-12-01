@@ -4,7 +4,7 @@ Généré le 2026-12-01 par `security-kit/security_report.py` depuis GitHub (`Ap
 
 | Contrôle | État |
 |---|---|
-| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 74 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `e1f8674`, le 2026-12-01) : https://github.com/ApollonASM8977/NumerologieWeb/actions/runs/46727663128 |
+| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 21 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `519c202`, le 2026-12-01) : https://github.com/ApollonASM8977/NumerologieWeb/actions/runs/46734390075 |
 | Alertes Dependabot | 59 ouverte(s) : high 24, medium 31, low 4 |
 | Alertes CodeQL (code scanning) | 0 ouverte(s) |
 | Alertes secret scanning de GitHub | 0 ouverte(s) |
