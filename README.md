@@ -8,11 +8,13 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
 
+![NumerologieWeb — full numerology profile: life path, expression & motivation numbers](docs/screenshot.png)
+
 ---
 
 ## Qu'est-ce que NumerologieWeb ?
 
-NumerologieWeb est une application web full-stack qui calcule et interprète vos **nombres numérÐ¾Ð»Ð¾Ð³iques** à partir de votre prénom, nom et date de naissance.  
+NumerologieWeb est une application web full-stack qui calcule et interprète vos **nombres numérologiques** à partir de votre prénom, nom et date de naissance.  
 Interface mystique violet/or — entièrement locale, aucune donnée envoyée à l'extérieur.
 
 ---
